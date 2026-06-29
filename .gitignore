@@ -1,0 +1,29 @@
+# Build outputs
+firmware/build/
+firmware/.pio/
+*.o
+*.elf
+*.hex
+*.bin
+*.map
+
+# KiCad
+*.000
+*.bak
+kicad/*-backups/
+kicad/fp-info-cache
+
+# 3D / enclosure
+enclosure/*.stl
+enclosure/*.gcode
+*.3mf
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+*.swp
+*~
